@@ -1,0 +1,23 @@
+StorageAccounts:
+  - name: storage_account_1
+    type: Standard_LRS
+    location: eastus
+  - name: storage_account_2
+    type: Standard_GRS
+    location: westus
+
+KeyVaults:
+  - name: key_vault_1
+    location: eastus
+    properties:
+      tenantId: "12345678-1234-1234-1234-123456789012"
+      sku:
+        family: A
+        name: standard
+  - name: key_vault_2
+    location: westus
+    properties:
+      tenantId: "87654321-4321-4321-4321-210987654321"
+      sku:
+        family: A
+        name: premium

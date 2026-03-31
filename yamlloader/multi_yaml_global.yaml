@@ -1,0 +1,4 @@
+Global:
+  - name: global
+    path: global.yaml
+
